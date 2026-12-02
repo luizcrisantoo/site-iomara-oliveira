@@ -1,0 +1,9 @@
+/* Paleta da Dra. Iomara: madeira e areia do consultório */
+:root {
+  --brand: #7a5a43; --brand-strong: #634733; --brand-deep: #463225; --gold: #efdcc2; --accent: #c49a6c; --wine: #2b1f17; --wine-deep: #1d150f;
+  --bg-1: #fcfaf8; --bg-2: #f6f0ea; --bg-3: #ebe1d6; --bg-4: #634733; --bg-5: #543d2c; --bg-6: #463225; --bg-7: #30231a;
+  --text: #2a221c; --text-muted: #5b5047; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ece1d5; --line: #ece4da;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
